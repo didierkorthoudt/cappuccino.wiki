@@ -29,3 +29,18 @@ So, if you do nothing, your application with receive nothing (except, of course,
 @end
 ```
 _Remark:_ -removeAllTrackinkAreas is a convenient method (that doesn't exist in Cocoa) that, as you can guess, removes all tracking areas of the view.
+
+##Cursor management##
+
+CPTrackingArea also introduces easy cursor management. If you want your view to set a special cursor when mouse is inside it (or a part of it), just add a tracking area with the CPTrackingCursorUpdate option set and implement -cursorUpdate method in the CPView subclass.
+
+##Test application##
+
+You can play with tracking areas using the following application: [http://www.segi.be/capptests/TrackingArea/index.html](http://www.segi.be/capptests/TrackingArea/index.html)
+
+##Documentation##
+
+Please refer to Apple documentation:
+
+- [Using Tracking-Area Objects](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/EventOverview/TrackingAreaObjects/TrackingAreaObjects.html)
+- [NSTrackingArea Class Reference](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/NSTrackingArea_class/)
