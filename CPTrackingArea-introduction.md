@@ -38,6 +38,8 @@ CPTrackingArea also introduces easy cursor management. If you want your view to 
 
 You can play with tracking areas using the following application: [http://www.segi.be/capptests/TrackingArea/index.html](http://www.segi.be/capptests/TrackingArea/index.html)
 
+See also the TrackingArea application in the Tests/Manual folder of Cappuccino 0.9.9.
+
 ##Documentation##
 
 Please refer to Apple documentation:
