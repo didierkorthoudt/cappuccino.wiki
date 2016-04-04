@@ -10,7 +10,7 @@ Because mouse events handling was really straightforward: every event was sent t
 
 With CPTrackingArea, only requesting views will receive requested events.
 
-So, if you do nothing, your application with receive nothing (except, of course, standard Cappuccino controls).
+So, if you do nothing, your application will receive nothing (except, of course, standard Cappuccino controls).
 
 **Don't worry**, a special behavior has been implemented to ease things (this differs from Cocoa way of doing): when adding a CPView in the view hierarchy (that is, in a window), a special call to -updateTrackingAreas method is done directly on the view. So, to get your CPView subclass back to life, just add the following category:
 ```
